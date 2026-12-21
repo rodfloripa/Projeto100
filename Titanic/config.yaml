@@ -1,0 +1,11 @@
+aws:
+  region: "us-east-1"
+  role_name: "AmazonSageMaker-ExecutionRole"
+  s3_bucket: "titanic-model-bucket-634510061385"
+
+sagemaker:
+  endpoint_name: "titanic-endpoint-v2"
+  instance_type: "ml.m5.large"
+  instance_count: 1
+  framework_version: "1.2-1"
+  model_s3_key: "titanic/model/model.tar.gz"
