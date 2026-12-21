@@ -25,7 +25,7 @@
 ```text
 Titanic/
 ├── config/
-│   └── config.yaml          # Hiperparâmetros, parâmetros de dados e caminhos (YAML)
+│   └── config.yaml          # Poucos parametros
 ├── data/
 │   └── titanic.csv          # Base de dados bruta do Titanic
 ├── src/
@@ -41,6 +41,7 @@ Titanic/
 ├── Makefile                 # Automação de comandos (setup, deploy, destroy, clean)
 ├── orchestrator.py          # Orquestração principal do pipeline
 ├── requirements.txt         # Dependências do projeto
+|── config.yaml              # Hiperparâmetros, parâmetros de dados e caminhos (YAML)
 └── README.md                # Documentação do projeto
 ```
 
