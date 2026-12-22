@@ -1,0 +1,20 @@
+aws:
+  region: us-east-1
+  role_name: AmazonSageMaker-ExecutionRole
+  s3_bucket: titanic-sagemaker-us-east-1-634510061385
+sagemaker:
+  endpoint_name: titanic-endpoint-v3
+  instance_type: ml.m5.large
+  instance_count: 1
+  framework_version: 1.2-1
+  model_s3_key: titanic/model/model.tar.gz
+paths:
+  artifacts_dir: artifacts
+  model_filename: model.joblib
+  tar_filename: model.tar.gz
+params:
+  n_estimators: 100
+  max_depth: 4
+  learning_rate: 0.1
+  random_state: 42
+  eval_metric: logloss

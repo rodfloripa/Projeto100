@@ -1,0 +1,8 @@
+sagemaker==2.219.0
+boto3
+joblib
+xgboost
+scikit-learn
+pandas
+pydantic
+pyyaml
