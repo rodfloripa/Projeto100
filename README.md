@@ -25,7 +25,6 @@
 
 ```text
 Titanic Final/
-├── Titanic/                 # Subdiretório auxiliar / legado do projeto
 ├── artifacts/               # Artefatos locais (model.joblib, model.tar.gz)
 ├── config/
 │   
