@@ -1,5 +1,5 @@
 
-# Pipeline MLOps no AWS SageMaker com SOLID e Configurações Prontas para Produção
+# Titanic no AWS SageMaker com SOLID e Configurações Prontas para Produção
 
 ## 1. Objetivo
 
