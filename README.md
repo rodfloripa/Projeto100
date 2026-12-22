@@ -81,7 +81,7 @@ python3.11 -m venv .venv
 <p align="justify">Este projeto <strong>não</strong> é zero-config para terceiros: nomes de buckets S3 são globalmente únicos e o bucket utilizado durante o desenvolvimento pertence a outra conta. Antes de rodar o pipeline em outra conta, ajuste os parâmetros abaixo:</p>
 
 - **Bucket S3 próprio:** crie um bucket na sua conta/região e atualize o nome do bucket em `config.yaml` (e em qualquer referência de upload/deploy).
-- **Nome do endpoint:** ajuste o nome do endpoint em `config.yaml` se quiser evitar conflitos com recursos existentes.
+- **Nome do endpoint(opcional):** ajuste o nome do endpoint em `config.yaml` se quiser evitar conflitos com recursos existentes.
 - **Compatibilidade do artefato:** caso `artifacts/` não esteja versionado ou tenha sido treinado em outra versão, gere o pacote compatível com o runtime do container (`scikit-learn==1.2.1`) antes do deploy.
 
 <p align="justify">Execute o comando abaixo para criar o ambiente virtual Python e instalar automaticamente todas as dependências necessárias ao funcionamento do projeto.</p>
