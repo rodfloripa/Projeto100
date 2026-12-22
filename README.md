@@ -28,7 +28,7 @@ Titanic Final/
 ├── Titanic/                 # Subdiretório auxiliar / legado do projeto
 ├── artifacts/               # Artefatos locais (model.joblib, model.tar.gz)
 ├── config/
-│   └── config.yaml          # Parâmetros complementares de configuração
+│   
 ├── data/                    # Base de dados bruta e derivados do Titanic
 ├── src/
 │   ├── __init__.py
