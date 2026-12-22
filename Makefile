@@ -1,14 +1,17 @@
-.PHONY: setup create-bucket train deploy-endpoint test-api clean destroy
+.PHONY: setup setup-role create-bucket train deploy-endpoint test-api clean destroy
 
 PYTHON := .venv/bin/python
 ENV_RUN := PYTHONPATH=. $(PYTHON)
 
 setup:
 	python3 -m venv .venv
-	.venv/bin/pip install --upgrade pip
-	.venv/bin/pip install -r requirements.txt
+	$(PYTHON) -m pip install --upgrade pip
+	$(PYTHON) -m pip install -r requirements.txt
 
-create-bucket:
+setup-role: setup
+	$(ENV_RUN) src/setup_role.py
+
+create-bucket: setup-role
 	$(ENV_RUN) src/create_bucket.py
 
 train: create-bucket
